@@ -31,7 +31,7 @@
 **Специальность:** Инноватика | **Степень:** Бакалавр  
 -->
 
-
+<!-- 
 ## 📜 Сертификаты
 
 <table>
@@ -104,7 +104,7 @@
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="24" title="PostgreSQL">
     </td>
     <!-- <td>2025-05-31</td> -->
-
+-->
 
 
 
