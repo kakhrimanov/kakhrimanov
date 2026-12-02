@@ -13,13 +13,6 @@
     <td>Практический тренажёр по анализу данных: работа с табличными данными, агрегации и визуализация в Python на датасете SuperStore</td>
     <td>Python (Jupyter Notebook)</td>
   </tr>
-
-
-  <tr>
-    <td><a href="https://github.com/kakhrimanov/projects_kakhrimanov/tree/f0d775d634bf9be2f44b1875ba573632270ed9eb/projects/cryptocurrency" target="_blank"> Исследование и визуализация исторических данных по криптовалютам за 2013–2021 годы </a></td>
-    <td>Исторический анализ цен и рыночной капитализации криптовалют. Предобработка данных в Python, расчёт метрик в PostgreSQL и интерактивная визуализация в DataLens по <a href="https://datalens.yandex/et1ycgf9n5a6z" target="_blank"> ссылке </td>
-    <td>Python (Jupyter Notebook), PostgreSQL, Yandex DataLens</td>
-  </tr>
 </table>
 
 <!-- 
